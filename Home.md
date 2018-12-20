@@ -1,0 +1,1 @@
+동영상 URL -> https://youtu.be/C6tsv059DCo
